@@ -1,1 +1,2 @@
-This page is dedicated to display the overall system as well as the detailed flow logic of the project. 
+This page is dedicated to display the overall system: 
+[[/docs/flowcharts/Block_Diagram.jpg]]
