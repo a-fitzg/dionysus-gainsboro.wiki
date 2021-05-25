@@ -12,8 +12,11 @@ The data rate used will be 33 Hz. This is determined by zephyr's bluetooth adver
 
 # Wireless packet structure
 
-### Static node to mobile node
-![Packet structure from static node](https://github.com/a-fitzg/csse4011-project/blob/master/docs/wireless/Protocol_static.png)
+### Static node to mobile node (ultrasonic packet)
+![Packet structure from static node with ultrasonic](https://github.com/a-fitzg/csse4011-project/blob/master/docs/wireless/Protocol_mobile_us.png)
+
+### Static node to mobile node (non-ultrasonic packet)
+![Packet structure from static node without ultrasonic](https://github.com/a-fitzg/csse4011-project/blob/master/docs/wireless/Protocol_static_no_us.png)
 
 ### Mobile node to base node
 ![Packet structure from mobile node](https://github.com/a-fitzg/csse4011-project/blob/master/docs/wireless/Protocol_mobile.png)
